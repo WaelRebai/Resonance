@@ -1,16 +1,64 @@
 {
   "version": 2,
-  "dgSpecHash": "Ysxd6SBhr+Q=",
-  "success": true,
+  "dgSpecHash": "KUmIYqnyBOc=",
+  "success": false,
   "projectFilePath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
-  "expectedPackageFiles": [
-    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.extensions.objectpool\\8.0.10\\microsoft.extensions.objectpool.8.0.10.nupkg.sha512",
-    "C:\\Users\\DELL\\.nuget\\packages\\soapcore\\1.2.1.11\\soapcore.1.2.1.11.nupkg.sha512",
-    "C:\\Users\\DELL\\.nuget\\packages\\system.codedom\\9.0.2\\system.codedom.9.0.2.nupkg.sha512",
-    "C:\\Users\\DELL\\.nuget\\packages\\system.security.cryptography.pkcs\\8.0.1\\system.security.cryptography.pkcs.8.0.1.nupkg.sha512",
-    "C:\\Users\\DELL\\.nuget\\packages\\system.security.cryptography.xml\\8.0.2\\system.security.cryptography.xml.8.0.2.nupkg.sha512",
-    "C:\\Users\\DELL\\.nuget\\packages\\system.servicemodel.http\\8.1.1\\system.servicemodel.http.8.1.1.nupkg.sha512",
-    "C:\\Users\\DELL\\.nuget\\packages\\system.servicemodel.primitives\\8.1.1\\system.servicemodel.primitives.8.1.1.nupkg.sha512"
-  ],
-  "logs": []
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'SoapCore (>= 1.2.1.11)' for 'net9.0'.",
+      "projectPath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "filePath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "libraryId": "SoapCore",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.NETCore.App.Ref (= 9.0.11)' for 'net9.0'.",
+      "projectPath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "filePath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "libraryId": "Microsoft.NETCore.App.Ref",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.WindowsDesktop.App.Ref (= 9.0.11)' for 'net9.0'.",
+      "projectPath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "filePath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "libraryId": "Microsoft.WindowsDesktop.App.Ref",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.AspNetCore.App.Ref (= 9.0.11)' for 'net9.0'.",
+      "projectPath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "filePath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "libraryId": "Microsoft.AspNetCore.App.Ref",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1100",
+      "level": "Error",
+      "message": "Unable to resolve 'Microsoft.NETCore.App.Host.win-x64 (= 9.0.11)' for 'net9.0'.",
+      "projectPath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "filePath": "D:\\Resonance\\ResonanceBackend\\billing-service\\billing-service.csproj",
+      "libraryId": "Microsoft.NETCore.App.Host.win-x64",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
 }

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("billing-service")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ff8c3abe8363ec66f69910b87a31071e60224a91")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3bbea4ec3888f408aa789c116bf387532e8dafa2")]
 [assembly: System.Reflection.AssemblyProductAttribute("billing-service")]
 [assembly: System.Reflection.AssemblyTitleAttribute("billing-service")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
